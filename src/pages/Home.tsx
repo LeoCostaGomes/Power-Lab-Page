@@ -1,6 +1,6 @@
 import NavBar from "../components/NavBar";
 import DownloadButton from "../components/DownloadButton";
-import "./home.css";
+import "./Home.css";
 
 export default function Home() {
     return (

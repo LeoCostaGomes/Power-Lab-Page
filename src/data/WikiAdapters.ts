@@ -102,6 +102,6 @@ export function stageToWikiItem(stage: ApiStage): WikiItem {
         // Sprite do bot (raquete + skin aplicada) usado como imagem do
         // card. Troque para outro campo (ex.: stage.reward.sprite) se
         // preferir outra imagem de capa aqui.
-        image: stage.skinBot.sprite,
+        image: stage.skinBot?.sprite ?? stage.reward?.sprite,
     };
 }
